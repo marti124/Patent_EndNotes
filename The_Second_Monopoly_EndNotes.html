@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="source-master" content="Bk_Z_Book_Endnotes_v309.docx">
-<meta name="build-datetime" content="December 20, 2026 12:56PM EST">
+<meta name="source-master" content="Bk_Z_Book_Endnotes_v310.docx">
+<meta name="build-datetime" content="December 20, 2026 1:14PM EST">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Second Monopoly &mdash; Endnotes, Glossary &amp; Key Terms</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -82,10 +82,16 @@
      carry their own spacing. The first row (model name / execution line) gets a
      light navy tint so each response box has a clear heading band. */
   table.voto.response{margin:1rem 0 1.8rem;font-size:.92rem;}
-  table.voto.wide{table-layout:fixed;font-size:.74rem;}
+  table.voto.wide{table-layout:fixed;font-size:.84rem;}
   table.voto.wide th,table.voto.wide td,table.voto.wide td p{padding:4px 5px;text-align:left;overflow-wrap:anywhere;hyphens:none;}
   table.voto.wide td p{padding:0;margin:0;}
-  table.voto.wide th{font-size:.6rem;letter-spacing:0;}
+  table.voto.wide th{font-size:.7rem;letter-spacing:0;}
+  table.voto.wide:not(.four) td:first-child,table.voto.wide:not(.four) td:first-child p{white-space:nowrap;overflow-wrap:normal;padding-left:2px;padding-right:0;}
+  table.voto.four{font-size:.95rem;line-height:1.4;}
+  table.voto.four th{font-size:.8rem;}
+  table.voto.four th,table.voto.four td{padding:7px 10px;}
+  table.voto:not(.cases):not(.response) td p{margin:0;text-align:left;hyphens:none;}
+  p.scope{text-align:left;hyphens:none;}
   table.voto.response td{padding:10px 14px;text-align:justify;}
   table.voto.response tr td{background:#ffffff;}
   table.voto.response tr:first-child td{background:#eef1f6;font-weight:500;
@@ -123,6 +129,13 @@
     .body{padding:24px 20px 32px;}
     p{text-align:left;}
     table.voto{font-size:.85rem;}
+    table.voto.response td,table.voto.response td p{overflow-wrap:anywhere;}
+    /* v25: on a phone a wide table slides sideways instead of breaking words letter by letter */
+    table.voto.wide,table.voto.four{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;table-layout:auto;font-size:.9rem;}
+    table.voto.wide th,table.voto.wide td,table.voto.wide td p{overflow-wrap:normal;word-break:normal;}
+    table.voto.wide th,table.voto.wide td{min-width:6.5em;}
+    table.voto.wide th:last-child,table.voto.wide td:last-child{min-width:15em;}
+    table.voto.wide:not(.four) th:first-child,table.voto.wide:not(.four) td:first-child{min-width:2.2em;}
   }
 </style>
 </head>
@@ -142,7 +155,7 @@
         <p class="mh-author">Roleigh Martin</p>
         <p class="mh-affil">Founder, the Make American Living Affordable (MALA) movement on X</p>
         <p class="mh-affil">Foreword by Gord Magill, author of <em>End of the Road: Inside the War on Truckers</em></p>
-        <p class="mh-built">Web page created December 20, 2026 12:56PM EST</p>
+        <p class="mh-built">Web page created December 20, 2026 1:14PM EST</p>
       </div>
       <p class="companion">This is the complete back-matter apparatus to the book above &mdash;
       its Endnotes, Endnote Commentary, Supreme&nbsp;Court case notes, Glossary, and Key&nbsp;Terms,
@@ -992,7 +1005,7 @@
 </tbody></table>
 <p class="subhead"><strong>The cost calculation for the autonomous platform</strong></p>
 <p>Goldman’s $8.56 is the cost of the whole truck in 2025, so it is set against Aurora’s price for the whole service. The 85-cent fee buys the driving alone.</p>
-<table class="voto wide">
+<table class="voto wide four">
 <colgroup><col style="width:21.7%"><col style="width:10.9%"><col style="width:14.1%"><col style="width:53.3%"></colgroup><thead><tr><th>Cost</th><th>Per unit</th><th>Operation</th><th>Comment</th></tr></thead>
 <tbody>
 <tr><td><p>$125,000–$150,000</p></td><td><p>Truck</p></td><td><p>Add</p></td><td><p>Sensor and computing stack (Goldman Sachs Research)</p></td></tr>
@@ -1021,7 +1034,7 @@
 <p>The 225,000 miles a year for a team of two is 4,500 miles a week over 50 weeks.</p>
 <p class="subhead"><strong>The investors’ ledger</strong></p>
 <p>An accumulated deficit is the sum of a company’s losses, less its profits, since it began.</p>
-<table class="voto wide">
+<table class="voto wide four">
 <colgroup><col style="width:14.1%"><col style="width:34.8%"><col style="width:26.1%"><col style="width:25.0%"></colgroup><thead><tr><th>Company</th><th>Losses</th><th>Profits covered losses</th><th>Read in</th></tr></thead>
 <tbody>
 <tr><td><p>Amazon</p></td><td><p>Began July 1995. Accumulated deficit $3.0 billion at December 31, 2002.</p></td><td><p>2009. Deficit $730 million at the end of 2008; retained earnings $172 million at the end of 2009.</p></td><td><p>Forms 10-K for 2002 and 2009</p></td></tr>
@@ -1112,7 +1125,11 @@
 <h2 id="appendix-a">Appendix A: SCOTUS Case Master Table</h2>
 <p><em>The Second Monopoly</em></p>
 <p><em>One hundred thirty-six rulings surveyed, 1815–2025 · cross-reference table, sorted by decision year</em></p>
-<blockquote>Scope. Every Supreme Court ruling this book surveys appears here: one hundred thirty-six rulings spanning two hundred ten years, from <em>Evans v. Jordan</em> (1815) to <em>Mahmoud v. Taylor</em> (2025). Inclusion is not endorsement, and survey is not citation. Some of these rulings are discussed in the running text. Others are here because a defender of the wall would raise them, because the open-book examination puts them in play, or because they bear on the argument at one remove. A row earns its place by belonging to the field the argument must cross, not by appearing in a chapter. A ruling cited only in these endnotes, such as the six the post-chapter audit adds, has a row as well. The table lists every case the argument relies on, every case cited to concede a point, and every case a defender of the wall would cite in response — each described for what it actually holds. Several cut against parts of the argument, and the “Why Case is Relevant” note says so plainly. Each row also records how the Court divided, in the Score field explained in the key that follows the table. Cases decided on state-law preemption or copyright grounds are marked as such; they are cited for the principle they state, not for holdings they do not contain. Each row is one Supreme Court ruling. Nineteen of those rulings decided more than one separately docketed case in a single opinion — Lynch v. United States (two), Shoshone Tribe of Indians v. United States (two), United States v. Lovett (three), Brown v. Board of Education (four), Gayle v. Browder (two), Reid v. Covert (two), Graham v. John Deere Co. (three), Railway Labor Executives’ Association v. Gibbons (two), Simon v. Eastern Kentucky Welfare Rights Organization (two), Chevron U.S.A., Inc. v. Natural Resources Defense Council, Inc. (three), Allegheny Pittsburgh Coal Co. v. County Commission of Webster County (two), Printz v. United States (two), National Federation of Independent Business v. Sebelius (three), Roman Catholic Diocese of Brooklyn v. Cuomo (two), National Federation of Independent Business v. Department of Labor (two), Biden v. Missouri (two), West Virginia v. Environmental Protection Agency (four), Food and Drug Administration v. Alliance for Hippocratic Medicine (two), and Loper Bright Enterprises v. Raimondo (two) — so the one hundred thirty-six rulings listed here resolved one hundred sixty-three cases. Bolling v. Sharpe is listed on its own line because it was decided independently of Brown, on Fifth Amendment grounds, and was not among the four cases Brown consolidated. A companion case argued and decided the same day but carrying its own opinion is not part of the ruling it accompanies: Compco Corp. v. Day-Brite Lighting is a companion to Sears, Roebuck &amp; Co. v. Stiffel Co., not part of it, and each has a row. For the same reason College Savings Bank v. Florida Prepaid Postsecondary Education Expense Board (527 U.S. 666) and Florida Prepaid Postsecondary Education Expense Board v. College Savings Bank (527 U.S. 627), decided the same day between the same parties, each have a row. Not one of the one hundred thirty-six holds that a federal agency may prohibit the remanufacture of a patent-expired design. The Court has never been asked.</blockquote>
+<p class="scope">Scope. Every Supreme Court ruling this book surveys appears here: one hundred thirty-six rulings spanning two hundred ten years, from <em>Evans v. Jordan</em> (1815) to <em>Mahmoud v. Taylor</em> (2025). Inclusion is not endorsement. Some of these rulings are discussed in the running text. Others are here because a defender of the wall would raise them, because the open-book examination puts them in play, or because they bear on the argument indirectly. A ruling cited only in these endnotes, such as the six the post-chapter audit adds, has a row as well. The table lists every case the argument relies on, every case cited to concede a point, and every case a defender of the wall would cite in response — each described for what it actually holds. Several cut against parts of the argument, and the “Why Case is Relevant” note says so plainly.</p>
+<p class="scope">Each row also records how the Court divided, in the Score field explained in the key that follows the table. Cases decided on state-law preemption or copyright grounds are marked as such; they are cited for the principle they state, not for holdings they do not contain.</p>
+<p class="scope">Each row is one Supreme Court ruling. Nineteen of those rulings decided more than one separately docketed case in a single opinion — Lynch v. United States (two), Shoshone Tribe of Indians v. United States (two), United States v. Lovett (three), Brown v. Board of Education (four), Gayle v. Browder (two), Reid v. Covert (two), Graham v. John Deere Co. (three), Railway Labor Executives’ Association v. Gibbons (two), Simon v. Eastern Kentucky Welfare Rights Organization (two), Chevron U.S.A., Inc. v. Natural Resources Defense Council, Inc. (three), Allegheny Pittsburgh Coal Co. v. County Commission of Webster County (two), Printz v. United States (two), National Federation of Independent Business v. Sebelius (three), Roman Catholic Diocese of Brooklyn v. Cuomo (two), National Federation of Independent Business v. Department of Labor (two), Biden v. Missouri (two), West Virginia v. Environmental Protection Agency (four), Food and Drug Administration v. Alliance for Hippocratic Medicine (two), and Loper Bright Enterprises v. Raimondo (two) — so the one hundred thirty-six rulings listed here resolved one hundred sixty-three cases.</p>
+<p class="scope">Bolling v. Sharpe is listed on its own line because it was decided independently of Brown, on Fifth Amendment grounds, and was not among the four cases Brown consolidated. A companion case argued and decided the same day but carrying its own opinion is not part of the ruling it accompanies: Compco Corp. v. Day-Brite Lighting is a companion to Sears, Roebuck &amp; Co. v. Stiffel Co., not part of it, and each has a row. For the same reason College Savings Bank v. Florida Prepaid Postsecondary Education Expense Board (527 U.S. 666) and Florida Prepaid Postsecondary Education Expense Board v. College Savings Bank (527 U.S. 627), decided the same day between the same parties, each have a row.</p>
+<p class="scope">Not one of the one hundred thirty-six holds that a federal agency may prohibit the remanufacture of a patent-expired design. The Court has never been asked.</p>
 <table class="voto cases">
 <thead><tr><th>#</th><th>SCOTUS Case</th><th>Description</th></tr></thead>
 <tbody>
@@ -1142,7 +1159,7 @@
 <p>101 U.S. 99 (1880)</p>
 <p><strong>Score: </strong>9x0*20</p></td><td><p><strong>General Description:  </strong>Charles Selden copyrighted a book explaining a system of bookkeeping, with ruled forms for putting it into practice. Baker published a book using a similar system with differently arranged forms. Selden’s estate sued for copyright infringement, contending that the copyright in the book carried with it the exclusive right to the system the book described.</p></td></tr>
 <tr><td colspan="2"><p>Justice Bradley, for the Court, held that the copyright secured the author’s explanation, not the art it explained. A method or system may be secured, if at all, only by patent; describing it in a copyrighted book gives no exclusive right to use it, and the forms necessary to practice it are open to the public. The case is the root of the rule that copyright reaches expression and not function.</p>
-<p><strong>Why Case is Relevant:  </strong><em>Objections Considered — The first of three reasons the copyright in engine-control firmware is narrower than its ninety-five-year term suggests: the maker’s </em><em>copyright covers its lines of code, not the job those lines do. A remanufacturer who writes its own program to run the same engine copies nothing copyright reaches.</em></p></td></tr>
+<p><strong>Why Case is Relevant:  </strong><em>Objections Considered</em> — The first of three reasons the copyright in engine-control firmware is narrower than its ninety-five-year term suggests: the maker’s copyright covers its lines of code, not the job those lines do. A remanufacturer who writes its own program to run the same engine copies nothing copyright reaches.</p></td></tr>
 <tr><td rowspan="2"><p>6</p></td><td><p><a href="https://supreme.justia.com/cases/federal/us/103/344/">Webber v. Virginia (1881)</a></p>
 <p>103 U.S. 344 (1881)</p>
 <p><strong>Score: </strong>—*7</p>
@@ -1591,7 +1608,7 @@
 <p>514 U.S. 549 (1995)</p>
 <p><strong>Score: </strong>5x4</p></td><td><p><strong>General Description:  </strong>The Gun-Free School Zones Act of 1990 made it a federal offense to possess a firearm within a school zone. A San Antonio high-school student carried a concealed handgun to school and was convicted under the Act. He argued that Congress lacked power under the Commerce Clause to regulate the possession of a gun near a school.</p></td></tr>
 <tr><td colspan="2"><p>Chief Justice Rehnquist, for a five-Justice majority, held the Act beyond the commerce power. Possession of a gun in a school zone is not economic activity and does not substantially affect interstate commerce; the Court declined to pile inference on inference to reach it. The first decision in sixty years to hold a federal statute outside the commerce power.</p>
-<p><strong>Why Case is Relevant:  </strong><em>Objections Considered — The model for the enumerated-powers question in The Rational-Basis Trap. The Court did not ask whether Congress could rationally have thought guns near schools harmful; it asked whether the activity was within the power. The Patent Clause prong must be pleaded in that form, or rational-basis review swallows it.</em></p></td></tr>
+<p><strong>Why Case is Relevant:  </strong><em>Objections Considered</em> — The model for the enumerated-powers question in <em>The Rational-Basis Trap</em>. The Court did not ask whether Congress could rationally have thought guns near schools harmful; it asked whether the activity was within the power. The Patent Clause prong must be pleaded in that form, or rational-basis review swallows it.</p></td></tr>
 <tr><td rowspan="2"><p>89</p></td><td><p><a href="https://supreme.justia.com/cases/federal/us/515/200/">Adarand Constructors, Inc. v. Peña (1995)</a></p>
 <p>515 U.S. 200 (1995)</p>
 <p><strong>Score: </strong>5x4*18</p></td><td><p><strong>General Description:  </strong>Justice O’Connor announced the judgment and delivered the opinion of the Court in relevant part, holding that all racial classifications imposed by any federal, state, or local governmental actor must be analyzed under strict scrutiny. Justices Stevens, Souter, and Ginsburg each dissented.</p></td></tr>
@@ -1764,7 +1781,7 @@
 <p>593 U.S. 1 (2021)</p>
 <p><strong>Score: </strong>6x2*21</p></td><td><p><strong>General Description:  </strong>Google built the Android platform to let programmers use the Java language and copied roughly 11,500 lines of declaring code from the Java SE application programming interface so that familiar calls would work on the new platform, writing its own implementing code. Oracle, which had acquired Java, sued for copyright infringement.</p></td></tr>
 <tr><td colspan="2"><p>Justice Breyer, for the Court, assumed without deciding that the declaring code was copyrightable and held Google’s copying fair use. The declaring code was functional and tied to the programmers’ investment in learning it; Google took only what was needed to let programmers work in a new environment; and the copying advanced the constitutional purpose of copyright by enabling new creative expression.</p>
-<p><strong>Why Case is Relevant:  </strong><em>Objections Considered — The second of three reasons the firmware copyright is narrower than its term: the Court has protected the room a rewriter needs. A remanufacturer may study the original engine-control module to learn what signals the engine expects and write new code to produce them, where no digital lock bars the study.</em></p></td></tr>
+<p><strong>Why Case is Relevant:  </strong><em>Objections Considered</em> — The second of three reasons the firmware copyright is narrower than its term: the Court has protected the room a rewriter needs. A remanufacturer may study the original engine-control module to learn what signals the engine expects and write new code to produce them, where no digital lock bars the study.</p></td></tr>
 <tr><td rowspan="2"><p>122</p></td><td><p><a href="https://supreme.justia.com/cases/federal/us/594/20-107/">Cedar Point Nursery v. Hassid (2021)</a></p>
 <p>594 U.S. 139 (2021)</p>
 <p><strong>Score: </strong>6x3</p>
@@ -2253,7 +2270,7 @@
 <tr><td><p>20</p></td><td><p>Florida Prepaid (1999)</p></td><td><p>Sometimes</p></td><td><p>Sometimes (a note case)</p></td><td><p>Notes only</p></td><td><p>0 of 82 keys; cited in Merges &amp; Duffy 8th at pp. 14, 808 and Ginsburg 7th at p. 734.</p></td></tr>
 </tbody></table>
 <p class="subhead"><strong>The survey rounds</strong></p>
-<table class="voto wide">
+<table class="voto wide four">
 <colgroup><col style="width:15.0%"><col style="width:23.5%"><col style="width:29.5%"><col style="width:32.1%"></colgroup><thead><tr><th>Date</th><th>Rulings</th><th>Tools</th><th>Prompt</th></tr></thead>
 <tbody>
 <tr><td><p>November 28, 2026</p></td><td><p>Five rulings and two controls</p></td><td><p>Deep Agent, Grok, OpenCase</p></td><td><p>Not printed here. The Endnotes entry “Research surveys of law-school teaching” reports the round.</p></td></tr>
@@ -2545,7 +2562,7 @@
 </tbody></table>
 <p class="subhead"><strong>What the second round changed</strong></p>
 <p>Claude’s December scan rated the first 25 again. Twelve entries changed and the other 13 held. The November column is the four-tool consensus.</p>
-<table class="voto wide">
+<table class="voto wide four">
 <colgroup><col style="width:16.0%"><col style="width:14.4%"><col style="width:26.7%"><col style="width:42.8%"></colgroup><thead><tr><th>Ruling</th><th>November</th><th>December</th><th>Evidence in December</th></tr></thead>
 <tbody>
 <tr><td><p>Continental Paper Bag</p></td><td><p>Sometimes</p></td><td><p>Sometimes (a note case)</p></td><td><p>In none of 50 keys; cited on four pages of Merges &amp; Duffy 8th.</p></td></tr>
